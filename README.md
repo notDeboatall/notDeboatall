@@ -54,5 +54,7 @@ Currently learning Python and machine learning.
 ## Stats
 
 <p align="center">
-  <img src="./stats.svg" width="100%" alt="GitHub contributions and streaks for the last 12 months">
+  <a href="https://raw.githubusercontent.com/notDeboatall/notDeboatall/main/stats.svg">
+    <img src="./stats.svg" width="100%" alt="GitHub contributions and streaks for the last 12 months">
+  </a>
 </p>

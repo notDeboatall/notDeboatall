@@ -30,7 +30,7 @@ colors = ["#1C2140", "#3B3F8F", "#5B8CFF", "#4CC9F0", "#FFD23F"]
 start = order[0] - dt.timedelta((order[0].weekday() + 1) % 7)
 grid = "".join(
     f'<rect x="{33 + (d - start).days // 7 * 15.7:.1f}" y="{118 + (d - start).days % 7 * 15}" '
-    f'width="12" height="12" rx="2" fill="{colors[days[d][1]]}"/>' for d in order)
+    f'width="12" height="12" rx="2" fill="{colors[days[d][1]]}"><title>{days[d][0]} contribution{"" if days[d][0] == 1 else "s"} on {d:%d %b %Y}</title></rect>' for d in order)
 tiles = [(total, "contributions", "#FF9F45"), (active, "active days", "#6EE7A0"),
          (now, "day current streak", "#4CC9F0"), (best, "day best streak", "#E879F9")]
 top = "".join(
