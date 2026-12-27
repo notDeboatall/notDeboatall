@@ -1,45 +1,58 @@
-# 💫 About Me:
-👋 Hi, I’m **Debo**, a B.Tech CSE student passionate about coding and continuous learning.
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="Debojeet, frontend and AI developer, open for internships">
+</p>
 
-🔭 **I’m currently working on**
-- Strengthening my **Java fundamentals**
-- Solving **DSA problems** step by step
-- Building small practice projects to improve logic
+<p align="center">
+  <a href="https://debojeet.online"><b>Play my portfolio</b></a> &nbsp;|&nbsp;
+  <a href="https://debojeet.online/assets/resume.pdf">Resume</a> &nbsp;|&nbsp;
+  <a href="https://linkedin.com/in/debojeet2006">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="https://leetcode.com/u/notDeboatall">LeetCode</a> &nbsp;|&nbsp;
+  <a href="mailto:debojeet.cs@gmail.com">Email</a>
+</p>
 
-👯 **I’m looking to collaborate on**
-- Beginner-friendly **Java / Web Development projects**
-- Learning-focused open-source contributions
+I build React interfaces and wire them to AI APIs. B.Tech CSE at ITER Bhubaneswar (2025–2029, CGPA 9.25), ranked 1st for Best Portfolio Site in the InAmigos AI web development internship.
 
-🤝 **I’m looking for help with**
-- **Data Structures & Algorithms**
-- Writing cleaner, more efficient Java code
+## Building now: ScamShield
 
-🌱 **I’m currently learning**
-- **Java**
-- **DSA**
-- Basics of **Web Development (HTML, CSS, JS)**
+A scam checker for links, UPI requests and messages. It gives a risk score from its own rules, then explains the warning signs using Gemini, with a built-in fallback. [Follow the code](https://github.com/notDeboatall/ScamShield)
 
-💬 **Ask me about**
-- Java basics
-- College CS life
-- Starting coding from scratch
+`Python` `FastAPI` `Gemini`
 
-⚡ **Fun fact**
-- I believe consistency beats talent every single time.
+## Things I’ve built
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/thedebojeet)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/debojeet2006)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:debojeet.cs@gmail.com)
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3>Learnify</h3>
+AI tutor and co-pilot for SIH 2026. I led frontend in a team of 6.<br><br>
+<code>React</code> <code>Supabase</code> <code>Gemini</code><br><br>
+<a href="https://github.com/Smr123-ddca/S28-AI-Tutor-SIH">View code</a>
+</td>
+<td width="33%" valign="top">
+<h3>Krishi-AI</h3>
+Agriculture assistant that answers crop questions. Team build at Trithon 7.0.<br><br>
+<code>React</code> <code>Node.js</code> <code>Hugging Face</code><br><br>
+<a href="https://krishi-ai-mocha.vercel.app/">Live demo</a>
+</td>
+<td width="33%" valign="top">
+<h3>Kult Elite</h3>
+Multi-page cinematic gym website, responsive on every screen.<br><br>
+<code>HTML</code> <code>CSS</code> <code>JavaScript</code><br><br>
+<a href="https://notdeboatall.github.io/gym-demo/">Live demo</a>
+</td>
+</tr>
+</table>
 
-## 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
+## Toolbox
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,react,nextjs,nodejs,tailwind,html,css,mysql,supabase,git,github&perline=12" alt="Java, JavaScript, React, Next.js, Node.js, Tailwind CSS, HTML, CSS, SQL, Supabase, Git, GitHub">
+</p>
 
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=notDeboatall&theme=dark&hide_border=false)
-![](https://nirzak-streak-stats.vercel.app/?user=notDeboatall&theme=dark&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=notDeboatall&theme=dark&hide_border=false&layout=compact)
+Currently learning Python and machine learning.
 
----
-[![](https://visitcount.itsvg.in/api?id=notDeboatall&icon=0&color=0)](https://visitcount.itsvg.in)
+## Stats
+
+<p align="center">
+  <img src="./stats.svg" width="100%" alt="GitHub contributions and streaks for the last 12 months">
+</p>
